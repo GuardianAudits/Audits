@@ -1,6 +1,6 @@
-# USDT0 — Guardian Security Audits
+# TENET (formerly USDT0) — Guardian Security Audits
 
-Browse interactive **USDT0** audit reports with searchable findings, severity breakdowns, and remediation status on the **[Guardian Portfolio](https://guardian.security/portfolio/usdt0/)**.
+Browse interactive **TENET** (formerly USDT0) audit reports with searchable findings, severity breakdowns, and remediation status on the **[Guardian Portfolio](https://guardian.security/portfolio/usdt0/)**.
 
 ## Published Reports
 
