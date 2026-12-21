@@ -16,7 +16,7 @@ Browse all **361 archived PDFs** across **103 protocols** below, or explore ever
 
 - Website: [guardian.security](https://guardian.security/)
 - Public Audit Portfolio: [guardian.security/portfolio](https://guardian.security/portfolio/)
-- GitHub Organization: [github.com/GuardianOrg](https://github.com/GuardianOrg)
+- GitHub Organization: [github.com/GuardianAudits](https://github.com/GuardianAudits)
 - YouTube: [@0xOwenThurm](https://www.youtube.com/@0xOwenThurm)
 - X: [@GuardianAudits](https://x.com/GuardianAudits)
 
@@ -119,7 +119,7 @@ Browse all **361 archived PDFs** across **103 protocols** below, or explore ever
 | Umami | 3 | `2025-01-26` | [View portfolio](https://guardian.security/portfolio/umami/) | [Umami/](Umami/) · [eGMX/](eGMX/) |
 | Universal | 2 | `2025-12-21` | [View portfolio](https://guardian.security/portfolio/universal/) | [Universal/](Universal/) |
 | Universal Digital Intl Limited | 1 | `2026-10-21` | [View portfolio](https://guardian.security/portfolio/universal-digital-intl-limited/) | [Universal Digital Intl Limited/](Universal%20Digital%20Intl%20Limited/) |
-| USDT0 | 48 | `2026-11-26` | [View portfolio](https://guardian.security/portfolio/usdt0/) | [USDT0/](USDT0/) |
+| TENET (formerly USDT0) | 48 | `2026-11-26` | [View portfolio](https://guardian.security/portfolio/usdt0/) | [USDT0/](USDT0/) |
 | Valantis | 3 | `2026-09-22` | [View portfolio](https://guardian.security/portfolio/valantis/) | [Valantis/](Valantis/) |
 | Vanir | 1 | `2025-02-27` | [View portfolio](https://guardian.security/portfolio/vanir/) | [Vanir/](Vanir/) |
 | VectorSkyTree | 1 | `2026-04-09` | [View portfolio](https://guardian.security/portfolio/vectorskytree/) | [VectorSkyTree/](VectorSkyTree/) |
